@@ -175,6 +175,5 @@ export const profile = {
 
 <img src="https://img.shields.io/github/followers/shreeshauppangala?style=for-the-badge&color=0D0F14&labelColor=E8C170" alt="GitHub Followers" />
 <img src="https://img.shields.io/github/stars/shreeshauppangala?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=0D0F14&labelColor=E8C170" alt="GitHub Stars" />
-<img src="https://img.shields.io/github/last-commit/shreeshauppangala/Portfolio?label=Portfolio%20Updated&style=for-the-badge&color=0D0F14&labelColor=E8C170" alt="Portfolio Last Commit" />
 
 </div>
